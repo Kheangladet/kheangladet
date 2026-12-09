@@ -1,5 +1,94 @@
 # Hey there! 👋 I'm Kheangladet
 
+Welcome to my GitHub profile!
+
+I'm a student at the **Police Academy of Cambodia (PAC)** with a strong interest in technology, computer science, and cybersecurity.
+
+My journey has taken a different direction, but my curiosity about technology has never disappeared. I enjoy exploring technical concepts, learning new skills, and understanding how technology can solve real-world problems.
+
+## 🎓 About Me
+
+- 🎓 Currently pursuing my bachelor's degree at the **Police Academy of Cambodia**.
+- 🔐 Interested in cybersecurity, networking, and digital investigations.
+- 💻 Previously explored web development and software engineering.
+- 🌱 Continuously learning and developing my technical knowledge.
+- 🎯 Long-term goal: Combine law enforcement knowledge with technical expertise, particularly in cybersecurity.
+
+## 🛠️ Technical Interests
+
+**Programming & Web Development**
+- HTML / CSS / JavaScript
+- React
+- Python
+- Java
+
+**Cybersecurity & Networking**
+- Cybersecurity fundamentals
+- Computer networking
+- Linux and Kali Linux
+- Network security
+- Digital investigations
+
+**Tools & Technologies**
+- Git & GitHub
+- Visual Studio Code
+- Windows
+- Linux
+
+*Currently refreshing my programming fundamentals and expanding my cybersecurity knowledge.*
+
+## 📁 Projects
+
+Here are some projects I've explored during my technology learning journey:
+
+### Travel Agency System
+A web-based application for managing travel bookings and tours.
+
+- React
+- JavaScript
+- Tailwind CSS
+
+🔗 [View Project](https://final-project-frontend-six-rho.vercel.app/)
+
+### Car Management System
+An application designed to manage vehicle information, perform CRUD operations, and organize data.
+
+### POS System
+A Point-of-Sale application exploring business operations, data management, and frontend-backend integration.
+
+## 🌱 Currently Exploring
+
+- Cybersecurity fundamentals
+- Networking and TCP/IP
+- Linux environments and Kali Linux
+- Python programming
+- Web technologies
+- The intersection of technology and law enforcement
+
+## 🎯 My Goals
+
+- Build a strong foundation in cybersecurity.
+- Improve my programming and problem-solving skills.
+- Understand digital investigations and cybercrime.
+- Combine technical knowledge with my future career in law enforcement.
+- Keep building practical projects and learning through experience.
+
+## 🤝 Connect With Me
+
+- 📧 Email: kheangladet702@gmail.com
+- 💼 LinkedIn: Coming Soon
+- 🌐 Portfolio: Coming Soon
+
+## ⭐ A Little About My Journey
+
+My path hasn't been straightforward. I started exploring computer science and software development, but life eventually led me to the Police Academy of Cambodia.
+
+I believe technology will always be an important part of my journey.
+
+**Different path, same curiosity. Always learning, always improving.** 🚀
+
+Thanks for visiting my profile!# Hey there! 👋 I'm Kheangladet
+
 Welcome to my GitHub profile! I'm a passionate university student exploring the world of computer science and software development. Here you'll find my projects, experiments, and contributions as I learn and grow as a developer.
 
 ## 🎓 About Me
